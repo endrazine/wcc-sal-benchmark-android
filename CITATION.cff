@@ -1,0 +1,22 @@
+{
+  "upload_type": "software",
+  "title": "WCC SAL Benchmark — Android (Bionic)",
+  "description": "Single-board (Android, bionic) reproduction of the Witchcraft Compiler Collection (wsh) SAL (Source Annotation Language) discovery experiment: a fault-injection oracle infers each libc function's pointer-access annotations (_In_/_Out_/_Inout_) by poisoning arguments, calling the reflected function, catching the resulting SIGSEGV/SIGBUS and classifying the access. Android (Bionic) port.",
+  "creators": [
+    {
+      "name": "Brossard, Jonathan",
+      "affiliation": "CNAM / CEDRIC; MOABI Solutions"
+    }
+  ],
+  "keywords": [
+    "Source Annotation Language",
+    "SAL",
+    "fault injection",
+    "libc",
+    "binary analysis",
+    "Witchcraft Compiler Collection",
+    "AArch64"
+  ],
+  "license": "cc-by-4.0",
+  "access_right": "open"
+}
