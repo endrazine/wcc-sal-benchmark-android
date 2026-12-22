@@ -19,6 +19,6 @@ keywords:
   - libc
   - binary analysis
   - Android - Bionic
-version: "1.0.0"
+version: "3.0.0"
 date-released: "2026-12-22"
-doi: 10.5281/zenodo.25543392
+doi: 10.5281/zenodo.25543533
