@@ -1,0 +1,16 @@
+{
+  "os": "Android",
+  "architecture": "aarch64",
+  "page_size": "4096",
+  "board": "galaxy-s9",
+  "kernel": "4.9.186-19871035",
+  "cpu_isa": "SM-G965U (sdm845)",
+  "libc_type": "bionic",
+  "libc_path": "/apex/com.android.runtime/lib64/bionic/libc.so",
+  "libc_version": "Android 10 Bionic (libc.so)",
+  "seed": 1234,
+  "iterations": 80,
+  "perfunc_cap_s": 112,
+  "wsh_timeout_s": 10,
+  "timestamp": "2026-12-22T20:08:58Z"
+}

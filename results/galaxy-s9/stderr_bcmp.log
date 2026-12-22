@@ -1,0 +1,4 @@
+DEBUG: skipping Android special ELF module: linker64
+DEBUG: skipping Android special ELF module: [vdso]
+DEBUG: skipping Android special ELF module: linker64
+DEBUG: skipping Android special ELF module: [vdso]

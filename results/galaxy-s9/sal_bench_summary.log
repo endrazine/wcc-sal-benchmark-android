@@ -1,0 +1,61 @@
+=== wsh SAL annotation benchmark (aarch64 / Android / bionic) ===
+Date: Tue Dec 22 20:24:09 UTC 2026
+Board: galaxy-s9   Device: SM-G965U (Android 10)
+Kernel: 4.9.186-19871035   Pages: 4096B   libc: Bionic (/apex/com.android.runtime/lib64/bionic/libc.so)
+Trials/fn: 80 (seed 1234)   per-call: 10s   cap: 112s/fn   loadbin: 0
+
+Total time: 888s
+TAG entries: 461   SIG records: 1937   functions: 28/32
+_input_ptr: 343   _output_ptr: 118   _exec_ptr: 0
+
+Per-function breakdown:
+---
+  atof  argument1  _input_ptr
+  atoi  argument1  _input_ptr
+  atol  argument1  _input_ptr
+  memchr  argument1  _input_ptr
+  memcmp  argument1  _input_ptr
+  memcmp  argument2  _input_ptr
+  memcpy  argument1  _output_ptr
+  memcpy  argument2  _input_ptr
+  memcpy  argument3  _input_ptr
+  memset  argument1  _output_ptr
+  strcat  argument1  _input_ptr
+  strcat  argument2  _input_ptr
+  strchr  argument1  _input_ptr
+  strcmp  argument1  _input_ptr
+  strcmp  argument2  _input_ptr
+  strcoll  argument1  _input_ptr
+  strcoll  argument2  _input_ptr
+  strcpy  argument1  _output_ptr
+  strcpy  argument2  _input_ptr
+  strcspn  argument1  _input_ptr
+  strcspn  argument2  _input_ptr
+  strdup  argument1  _input_ptr
+  strlen  argument1  _input_ptr
+  strncat  argument1  _input_ptr
+  strncat  argument2  _input_ptr
+  strncmp  argument1  _input_ptr
+  strncmp  argument2  _input_ptr
+  strncpy  argument1  _output_ptr
+  strncpy  argument2  _input_ptr
+  strnlen  argument1  _input_ptr
+  strpbrk  argument1  _input_ptr
+  strpbrk  argument2  _input_ptr
+  strrchr  argument1  _input_ptr
+  strspn  argument1  _input_ptr
+  strspn  argument2  _input_ptr
+  strstr  argument1  _input_ptr
+  strstr  argument2  _input_ptr
+  strtod  argument1  _input_ptr
+  strtod  argument2  _output_ptr
+  strtok  argument1  _input_ptr
+  strtok  argument2  _input_ptr
+  strtol  argument1  _input_ptr
+  strtol  argument2  _output_ptr
+  strtoul  argument1  _input_ptr
+  strtoul  argument2  _output_ptr
+  strxfrm  argument1  _output_ptr
+  strxfrm  argument2  _input_ptr
+
+PASS: both read and write faults detected over the campaign.

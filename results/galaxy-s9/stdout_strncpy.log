@@ -1,0 +1,40 @@
+Using frame pointer walking from 0x770c31c630
+Frame 0: 0x55e674d9d4 (/data/local/tmp/wsh-test/wsh)
+Frame 1: 0x55e674fb80 (/data/local/tmp/wsh-test/wsh)
+Frame 2: 0x770c323690 ([vdso])
+Frame 3: 0x55e677ac60 (/data/local/tmp/wsh-test/wsh)
+Frame 4: 0x55e675db08 (/data/local/tmp/wsh-test/wsh)
+Frame 5: 0x55e675ce9c (/data/local/tmp/wsh-test/wsh)
+Frame 6: 0x55e675e128 (/data/local/tmp/wsh-test/wsh)
+Frame 7: 0x55e6758a0c (/data/local/tmp/wsh-test/wsh)
+Frame 8: 0x55e6761618 (/data/local/tmp/wsh-test/wsh)
+Frame 9: 0x55e675d830 (/data/local/tmp/wsh-test/wsh)
+Frame 10: 0x55e6778f84 (/data/local/tmp/wsh-test/wsh)
+Frame 11: 0x55e675db08 (/data/local/tmp/wsh-test/wsh)
+Frame 12: 0x55e675ce9c (/data/local/tmp/wsh-test/wsh)
+Frame 13: 0x55e675e128 (/data/local/tmp/wsh-test/wsh)
+Frame 14: 0x55e6758a0c (/data/local/tmp/wsh-test/wsh)
+Frame 15: 0x55e674c0cc (/data/local/tmp/wsh-test/wsh)
+Frame 16: 0x55e6751070 (/data/local/tmp/wsh-test/wsh)
+Frame 17: 0x55e6753a34 (/data/local/tmp/wsh-test/wsh)
+Frame 18: 0x770adad89c (/apex/com.android.runtime/lib64/bionic/libc.so)
+Frame 19: 0x55e673d8e4 (/data/local/tmp/wsh-test/wsh)
+Invalid return address: 0x0
+Collected 20 valid frames
+	0x55e677ac60    /data/local/tmp/wsh-test/wsh(+0x53bc60)
+	0x55e675db08    /data/local/tmp/wsh-test/wsh(+0x51eb08)
+	0x55e675ce9c    /data/local/tmp/wsh-test/wsh(+0x51de9c)
+	0x55e675e128    /data/local/tmp/wsh-test/wsh(+0x51f128)
+[1;34m
+[SIGALRM]	Timeout[0m
+[1;34m
+[SIGALRM]	Timeout[0m
+[1;34m
+[SIGALRM]	Timeout[0m
+[1;34m
+[SIGALRM]	Timeout[0m
+[1;34m
+[SIGALRM]	Timeout[0m
+[1;34m
+[SIGALRM]	Timeout[0m
+ [*] all tests done (85 calls)

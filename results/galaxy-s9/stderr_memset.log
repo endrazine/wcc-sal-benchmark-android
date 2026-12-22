@@ -1,0 +1,212 @@
+DEBUG: skipping Android special ELF module: linker64
+DEBUG: skipping Android special ELF module: [vdso]
+DEBUG: skipping Android special ELF module: linker64
+DEBUG: skipping Android special ELF module: [vdso]
+ERROR: Out of memory (12)
+ERROR: Out of memory (12)
+ERROR: Out of memory (12)
+ERROR: Out of memory (12)
+ERROR: Out of memory (12)
+ERROR: Out of memory (12)
+ERROR: Out of memory (12)
+ERROR: Out of memory (12)
+ERROR: Out of memory (12)
+ERROR: Out of memory (12)
+ERROR: Out of memory (12)
+
+[WSH INTERNAL FAULT] sig 11 addr 0x18181818181823 pc 0x5e985bcc30 (in libcall post-processing, not attributed to the call)
+
+[WSH INTERNAL FAULT] sig 11 addr 0x18181818181823 pc 0x5e985bcc30 (in libcall post-processing, not attributed to the call)
+[WSH INTERNAL FAULT] repeated: aborting
+
+[WSH INTERNAL FAULT] sig 11 addr 0x18181818181823 pc 0x5e985bcc30 (in libcall post-processing, not attributed to the call)
+
+[WSH INTERNAL FAULT] sig 11 addr 0x18181818181823 pc 0x5e985bcc30 (in libcall post-processing, not attributed to the call)
+[WSH INTERNAL FAULT] repeated: aborting
+ERROR: Out of memory (12)
+ERROR: Out of memory (12)
+ERROR: Out of memory (12)
+ERROR: Out of memory (12)
+ERROR: Out of memory (12)
+ERROR: Out of memory (12)
+ERROR: Out of memory (12)
+ERROR: Out of memory (12)
+ERROR: Out of memory (12)
+ERROR: Out of memory (12)
+ERROR: Out of memory (12)
+ERROR: Out of memory (12)
+ERROR: Out of memory (12)
+ERROR: Out of memory (12)
+ERROR: Out of memory (12)
+
+[WSH INTERNAL FAULT] sig 11 addr 0xf8f8f8f8f8f8f903 pc 0x5e985bcc30 (in libcall post-processing, not attributed to the call)
+
+[WSH INTERNAL FAULT] sig 11 addr 0xf8f8f8f8f8f8f903 pc 0x5e985bcc30 (in libcall post-processing, not attributed to the call)
+[WSH INTERNAL FAULT] repeated: aborting
+ERROR: Out of memory (12)
+ERROR: Out of memory (12)
+ERROR: Out of memory (12)
+
+[WSH INTERNAL FAULT] sig 11 addr 0x6464646464646f pc 0x5e985bcc30 (in libcall post-processing, not attributed to the call)
+
+[WSH INTERNAL FAULT] sig 11 addr 0x6464646464646f pc 0x5e985bcc30 (in libcall post-processing, not attributed to the call)
+[WSH INTERNAL FAULT] repeated: aborting
+ERROR: Out of memory (12)
+ERROR: Out of memory (12)
+ERROR: Out of memory (12)
+ERROR: Out of memory (12)
+ERROR: Out of memory (12)
+ERROR: Out of memory (12)
+ERROR: Out of memory (12)
+ERROR: Out of memory (12)
+ERROR: Out of memory (12)
+ERROR: Out of memory (12)
+ERROR: Out of memory (12)
+ERROR: Out of memory (12)
+ERROR: Out of memory (12)
+ERROR: Out of memory (12)
+ERROR: Out of memory (12)
+ERROR: Out of memory (12)
+ERROR: Out of memory (12)
+ERROR: Out of memory (12)
+ERROR: Out of memory (12)
+ERROR: Out of memory (12)
+ERROR: Out of memory (12)
+ERROR: Out of memory (12)
+ERROR: Out of memory (12)
+ERROR: Out of memory (12)
+
+[WSH INTERNAL FAULT] sig 11 addr 0x8 pc 0x5e985a2180 (in libcall post-processing, not attributed to the call)
+
+[WSH INTERNAL FAULT] sig 11 addr 0x8 pc 0x5e985a2180 (in libcall post-processing, not attributed to the call)
+[WSH INTERNAL FAULT] repeated: aborting
+
+[WSH INTERNAL FAULT] sig 11 addr 0x6060606060611 pc 0x5e985bcc30 (in libcall post-processing, not attributed to the call)
+
+[WSH INTERNAL FAULT] sig 11 addr 0x6060606060611 pc 0x5e985bcc30 (in libcall post-processing, not attributed to the call)
+[WSH INTERNAL FAULT] repeated: aborting
+
+[WSH INTERNAL FAULT] sig 11 addr 0x8 pc 0x5e985a2180 (in libcall post-processing, not attributed to the call)
+
+[WSH INTERNAL FAULT] sig 11 addr 0x8 pc 0x5e985a2180 (in libcall post-processing, not attributed to the call)
+[WSH INTERNAL FAULT] repeated: aborting
+ERROR: Out of memory (12)
+ERROR: Out of memory (12)
+
+[WSH INTERNAL FAULT] sig 11 addr 0x101010101010c pc 0x5e985bcc30 (in libcall post-processing, not attributed to the call)
+
+[WSH INTERNAL FAULT] sig 11 addr 0x101010101010c pc 0x5e985bcc30 (in libcall post-processing, not attributed to the call)
+[WSH INTERNAL FAULT] repeated: aborting
+ERROR: Out of memory (12)
+ERROR: Out of memory (12)
+ERROR: Out of memory (12)
+
+[WSH INTERNAL FAULT] sig 11 addr 0x101010101010c pc 0x5e985bcc30 (in libcall post-processing, not attributed to the call)
+
+[WSH INTERNAL FAULT] sig 11 addr 0x101010101010c pc 0x5e985bcc30 (in libcall post-processing, not attributed to the call)
+[WSH INTERNAL FAULT] repeated: aborting
+
+[WSH INTERNAL FAULT] sig 11 addr 0x8 pc 0x5e985a2180 (in libcall post-processing, not attributed to the call)
+
+[WSH INTERNAL FAULT] sig 11 addr 0x8 pc 0x5e985a2180 (in libcall post-processing, not attributed to the call)
+[WSH INTERNAL FAULT] repeated: aborting
+ERROR: Out of memory (12)
+ERROR: Out of memory (12)
+ERROR: Out of memory (12)
+ERROR: Out of memory (12)
+ERROR: Out of memory (12)
+ERROR: Out of memory (12)
+ERROR: Out of memory (12)
+
+[WSH INTERNAL FAULT] sig 11 addr 0x8 pc 0x5e985a2180 (in libcall post-processing, not attributed to the call)
+
+[WSH INTERNAL FAULT] sig 11 addr 0x8 pc 0x5e985a2180 (in libcall post-processing, not attributed to the call)
+[WSH INTERNAL FAULT] repeated: aborting
+ERROR: Out of memory (12)
+ERROR: Out of memory (12)
+ERROR: Out of memory (12)
+ERROR: Out of memory (12)
+ERROR: Out of memory (12)
+ERROR: Out of memory (12)
+
+[WSH INTERNAL FAULT] sig 11 addr 0x4242424242424d pc 0x5e985bcc30 (in libcall post-processing, not attributed to the call)
+
+[WSH INTERNAL FAULT] sig 11 addr 0x4242424242424d pc 0x5e985bcc30 (in libcall post-processing, not attributed to the call)
+[WSH INTERNAL FAULT] repeated: aborting
+
+[WSH INTERNAL FAULT] sig 11 addr 0x101010101010c pc 0x5e985bcc30 (in libcall post-processing, not attributed to the call)
+
+[WSH INTERNAL FAULT] sig 11 addr 0x101010101010c pc 0x5e985bcc30 (in libcall post-processing, not attributed to the call)
+[WSH INTERNAL FAULT] repeated: aborting
+ERROR: Out of memory (12)
+ERROR: Out of memory (12)
+ERROR: Out of memory (12)
+ERROR: Out of memory (12)
+ERROR: Out of memory (12)
+ERROR: Out of memory (12)
+ERROR: Out of memory (12)
+ERROR: Out of memory (12)
+ERROR: Out of memory (12)
+ERROR: Out of memory (12)
+
+[WSH INTERNAL FAULT] sig 11 addr 0xf8f8f8f8f8f8f903 pc 0x5e985bcc30 (in libcall post-processing, not attributed to the call)
+ERROR: State not recoverable (131)
+
+[WSH INTERNAL FAULT] sig 11 addr 0xf8f8f8f8f8f8f903 pc 0x5e985bcc30 (in libcall post-processing, not attributed to the call)
+[WSH INTERNAL FAULT] repeated: aborting
+ERROR: Out of memory (12)
+ERROR: Out of memory (12)
+ERROR: Out of memory (12)
+ERROR: Out of memory (12)
+ERROR: Out of memory (12)
+ERROR: Out of memory (12)
+ERROR: Out of memory (12)
+ERROR: Out of memory (12)
+ERROR: Out of memory (12)
+ERROR: Out of memory (12)
+
+[WSH INTERNAL FAULT] sig 11 addr 0x1010101010101b pc 0x5e985bcc30 (in libcall post-processing, not attributed to the call)
+
+[WSH INTERNAL FAULT] sig 11 addr 0x1010101010101b pc 0x5e985bcc30 (in libcall post-processing, not attributed to the call)
+[WSH INTERNAL FAULT] repeated: aborting
+ERROR: Out of memory (12)
+ERROR: Out of memory (12)
+ERROR: Out of memory (12)
+ERROR: Out of memory (12)
+ERROR: Out of memory (12)
+ERROR: Out of memory (12)
+ERROR: Out of memory (12)
+ERROR: Out of memory (12)
+ERROR: Out of memory (12)
+ERROR: Out of memory (12)
+ERROR: Out of memory (12)
+ERROR: Out of memory (12)
+
+[WSH INTERNAL FAULT] sig 11 addr 0xe8e8e8e8e8e8e8f3 pc 0x5e985bcc30 (in libcall post-processing, not attributed to the call)
+
+[WSH INTERNAL FAULT] sig 11 addr 0xe8e8e8e8e8e8e8f3 pc 0x5e985bcc30 (in libcall post-processing, not attributed to the call)
+[WSH INTERNAL FAULT] repeated: aborting
+ERROR: Out of memory (12)
+ERROR: Out of memory (12)
+ERROR: Out of memory (12)
+ERROR: Out of memory (12)
+
+[WSH INTERNAL FAULT] sig 11 addr 0x8 pc 0x5e985a2180 (in libcall post-processing, not attributed to the call)
+
+[WSH INTERNAL FAULT] sig 11 addr 0x8 pc 0x5e985a2180 (in libcall post-processing, not attributed to the call)
+[WSH INTERNAL FAULT] repeated: aborting
+
+[WSH INTERNAL FAULT] sig 11 addr 0x18181818181823 pc 0x5e985bcc30 (in libcall post-processing, not attributed to the call)
+ERROR: State not recoverable (131)
+
+[WSH INTERNAL FAULT] sig 11 addr 0x18181818181823 pc 0x5e985bcc30 (in libcall post-processing, not attributed to the call)
+[WSH INTERNAL FAULT] repeated: aborting
+ERROR: Out of memory (12)
+ERROR: Out of memory (12)
+ERROR: Out of memory (12)
+ERROR: Out of memory (12)
+ERROR: Out of memory (12)
+ERROR: Out of memory (12)
+ERROR: Out of memory (12)
+ERROR: Out of memory (12)
+ERROR: Out of memory (12)
